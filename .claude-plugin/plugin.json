@@ -1,0 +1,9 @@
+{
+  "name": "expo-appwrite-patterns",
+  "description": "Production patterns for Expo + Appwrite apps — Apple Sign-In, Email OTP, local-first SQLite sync, offline queue, multi-user isolation, image upload/cache. Battle-tested in InvoiceFlowie2 and Recipio (MyRecipeBook).",
+  "author": {
+    "name": "wolves",
+    "apps": ["InvoiceFlowie2", "MyRecipeBook/Recipio"]
+  },
+  "version": "2.0.0"
+}
